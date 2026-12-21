@@ -12,5 +12,5 @@
 - **Cross-Platform:** Use the Web Player or install the dedicated Windows and Android apps.
 
 ### Links
-- **Official Website & Web Player:** [https://rolmo.duckdns.org/](https://rolmo.duckdns.org/)
+- **Official Website & Web Player:** https://rolmo.run.place/
 - **Latest Downloads (Windows & Android):** [GitHub Releases](https://github.com/YMPfounder/rolmo-downloads/releases/latest)
