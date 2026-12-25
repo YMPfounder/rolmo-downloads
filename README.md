@@ -3,7 +3,7 @@
 
 **Don't roll in ads. Just roll in your music.**
 
-[Rolmo Music Player](https://rolmo.duckdns.org/) is a fast, lightweight, ad-free music player available for **Windows**, **Android**, and **Web**.
+[Rolmo Music Player]https://rolmo.vercel.app/ is a fast, lightweight, ad-free music player available for **Windows**, **Android**, and **Web**.
 
 ### Features
 - **Ad-Free Streaming:** Listen to music without interruptions.
